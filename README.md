@@ -64,7 +64,7 @@
 ✦ Keyword & profanity filtering
 ✦ Purge / bulk delete
 ✦ Moderation & audit logs
-```
+`````
 
 </td>
 </tr>
