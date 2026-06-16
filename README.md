@@ -385,7 +385,7 @@ Phase 4 ░░░░░░░░░░░░░░░░░░░░ 🔄  Anti-
 
 <div align="center">
 
-**© Chroma AI — Private Project. All Rights Reserved.**
+**© Chroma AI BOT — Private Project. All Rights Reserved.**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,9,6&height=100&section=footer" width="100%"/>
 
